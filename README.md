@@ -1,4 +1,4 @@
-# Asthma-Detection-System
+# Respiratory Disease Detection via Audio (Vision Transformer)
 ML project to detect asthma and other respiratory diseases using audio spectrograms
 
 Project Title: Asthma Detection from Audio.
