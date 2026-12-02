@@ -59,10 +59,10 @@ Labels: tensor([1, 2, 1, 1])
 <img width="567" height="506" alt="image" src="https://github.com/user-attachments/assets/b55dd8ec-0bda-4005-9064-2d8a7b1db89f" />
 <img width="846" height="624" alt="image" src="https://github.com/user-attachments/assets/caa1507f-bd17-4944-a2d1-bea537bb1256" />
 
+## 📊 Results (from the notebook)
 
+| Model | Input | Validation accuracy |
+|---|---|---|
+| ViT-Base (`google/vit-base-patch16-224-in21k`), fine-tuned | Log-Mel spectrograms | **89.71%** |
 
-
-
-
-
-
+See the training log in `Asthma_Detection_Analysis.ipynb` for per-epoch loss and accuracy.
